@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_vertical"
+    tools:context=".MainActivity">
+
+
+    <Button
+        android:id="@+id/btnPlayer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Player"
+        android:layout_margin="10dp"
+        android:textSize="18sp"/>
+    <Button
+        android:id="@+id/btnLstV"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ListVeiw"
+        android:layout_margin="10dp"
+        android:textSize="18sp"/>
+    <Button
+        android:id="@+id/btnW"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Web"
+        android:layout_margin="10dp"
+        android:textSize="18sp"/>
+    <Button
+        android:id="@+id/btnRcrV"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="RecyclerView"
+        android:layout_margin="10dp"
+        android:textSize="18sp"/>
+
+</LinearLayout>
